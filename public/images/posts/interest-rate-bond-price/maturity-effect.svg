@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" font-family="'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<rect width="480" height="600" rx="16" fill="#fbfaf7"/>
+<text x="240" y="44" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2328">만기가 길수록 더 크게 움직여요</text>
+<text x="240" y="72" text-anchor="middle" font-size="16" fill="#5b6370">이자 연 3% 채권, 금리가 1%p 움직이면</text>
+<rect x="40" y="92" width="16" height="16" rx="3" fill="#c0392b"/><text x="62" y="106" font-size="15" fill="#1f2328">금리 4%로 오를 때</text><rect x="250" y="92" width="16" height="16" rx="3" fill="#1f7a4d"/><text x="272" y="106" font-size="15" fill="#1f2328">금리 2%로 내릴 때</text>
+<text x="36" y="182" font-size="18" font-weight="700" fill="#1f2328">1년</text>
+<rect x="213.0" y="144" width="7.0" height="26" rx="4" fill="#c0392b"/><text x="228" y="164" font-size="16" font-weight="700" fill="#c0392b">-1.0%</text>
+<rect x="220" y="180" width="7.0" height="26" rx="4" fill="#1f7a4d"/><text x="235.0" y="200" font-size="16" font-weight="700" fill="#1f7a4d">+1.0%</text>
+<text x="36" y="282" font-size="18" font-weight="700" fill="#1f2328">3년</text>
+<rect x="200.4" y="244" width="19.6" height="26" rx="4" fill="#c0392b"/><text x="228" y="264" font-size="16" font-weight="700" fill="#c0392b">-2.8%</text>
+<rect x="220" y="280" width="20.3" height="26" rx="4" fill="#1f7a4d"/><text x="248.3" y="300" font-size="16" font-weight="700" fill="#1f7a4d">+2.9%</text>
+<text x="36" y="382" font-size="18" font-weight="700" fill="#1f2328">10년</text>
+<rect x="163.3" y="344" width="56.7" height="26" rx="4" fill="#c0392b"/><text x="228" y="364" font-size="16" font-weight="700" fill="#c0392b">-8.1%</text>
+<rect x="220" y="380" width="63.0" height="26" rx="4" fill="#1f7a4d"/><text x="291.0" y="400" font-size="16" font-weight="700" fill="#1f7a4d">+9.0%</text>
+<text x="36" y="482" font-size="18" font-weight="700" fill="#1f2328">30년</text>
+<rect x="98.9" y="444" width="121.1" height="26" rx="4" fill="#c0392b"/><text x="228" y="464" font-size="16" font-weight="700" fill="#c0392b">-17.3%</text>
+<rect x="220" y="480" width="156.8" height="26" rx="4" fill="#1f7a4d"/><text x="384.8" y="500" font-size="16" font-weight="700" fill="#1f7a4d">+22.4%</text>
+<line x1="220" y1="136" x2="220" y2="536" stroke="#5b6370" stroke-width="1.5"/>
+<text x="240" y="566" text-anchor="middle" font-size="15" fill="#5b6370">이자 1년에 한 번, 액면 1,000만원 가정</text>
+<text x="240" y="588" text-anchor="middle" font-size="15" fill="#5b6370">세금·수수료 빼고 직접 계산한 값</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" font-family="'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<rect width="480" height="560" rx="16" fill="#fbfaf7"/>
+<text x="240" y="44" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2328">금리가 3%에서 4%로 오르면</text>
+<text x="240" y="72" text-anchor="middle" font-size="16" fill="#5b6370">만기 10년, 액면 1,000만원 채권 예시</text>
+<rect x="36" y="94" width="408" height="104" rx="10" fill="#ffffff" stroke="#5b6370" stroke-width="1.5"/>
+<text x="56" y="124" font-size="17" font-weight="700" fill="#1f2328">내가 가진 옛날 채권</text>
+<text x="56" y="152" font-size="16" fill="#1f2328">이자 연 3% → 해마다 30만원</text>
+<text x="56" y="178" font-size="15" fill="#5b6370">한번 정해진 이자는 바뀌지 않아요</text>
+<rect x="36" y="212" width="408" height="104" rx="10" fill="#ffffff" stroke="#1f7a4d" stroke-width="1.5"/>
+<text x="56" y="242" font-size="17" font-weight="700" fill="#1f7a4d">오늘 새로 나온 채권</text>
+<text x="56" y="270" font-size="16" fill="#1f2328">이자 연 4% → 해마다 40만원</text>
+<text x="56" y="296" font-size="15" fill="#5b6370">같은 1,000만원이면 이쪽이 더 좋죠</text>
+<line x1="240" y1="326" x2="240" y2="352" stroke="#5b6370" stroke-width="2"/>
+<polygon points="232,346 248,346 240,358" fill="#5b6370"/>
+<rect x="36" y="366" width="408" height="160" rx="10" fill="#fdf1ef" stroke="#c0392b" stroke-width="1.5"/>
+<text x="56" y="398" font-size="17" font-weight="700" fill="#c0392b">그래서 내 채권을 팔려면</text>
+<text x="56" y="428" font-size="16" fill="#1f2328">값을 깎아 줘야 사는 사람이 있어요</text>
+<text x="56" y="458" font-size="16" fill="#1f2328">1,000만원 → 약 919만원 (약 -8.1%)</text>
+<text x="56" y="488" font-size="15" fill="#5b6370">이 값에 사면 새 채권처럼</text>
+<text x="56" y="510" font-size="15" fill="#5b6370">연 4%를 받는 셈이 돼요</text>
+</svg>
